@@ -1,0 +1,13 @@
+Hello team,
+
+Please contact john.doe@gmail.com for project updates.
+You can also reach sarah_smith@company.org or billing@support.net.
+For urgent matters, email ceo@startup.io or hr.department@work.com.
+
+Invalid ones (should NOT be picked up):
+notanemail
+@missingname.com
+missing@
+
+Best regards,
+admin@codealpha.tech

@@ -1,0 +1,6 @@
+john.doe@gmail.com
+sarah_smith@company.org
+billing@support.net
+ceo@startup.io
+hr.department@work.com
+admin@codealpha.tech
